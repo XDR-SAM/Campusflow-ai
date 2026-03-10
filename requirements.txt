@@ -1,7 +1,7 @@
-fastapi
-uvicorn
-gradio>=4.0.0
-pymongo[srv]
-huggingface_hub
-pydantic
-dnspython
+fastapi==0.111.0
+uvicorn==0.29.0
+gradio==4.36.1
+pymongo[srv]==4.7.2
+huggingface_hub==0.23.4
+pydantic==2.7.4
+dnspython==2.6.1
