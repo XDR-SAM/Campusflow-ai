@@ -1,0 +1,7 @@
+fastapi
+uvicorn
+gradio>=4.0.0
+pymongo[srv]
+huggingface_hub
+pydantic
+dnspython
